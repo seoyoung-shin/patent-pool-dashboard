@@ -111,16 +111,16 @@
         <h1>📊 주간 특허풀 가입자 동향 대시보드</h1>
         <p>매주 월요일 오전 9시 자동 수집 · 전주 대비 신규 추가/삭제/표기변경 모니터링</p>
       </div>
-      <div class="update-badge">최근 수집: <strong>2026-12-16 17:23:37 KST</strong></div>
+      <div class="update-badge">최근 수집: <strong>2026-12-16 17:37:45 KST</strong></div>
     </div>
 
     <div class="alert-banner">
       <div class="alert-title">📢 금주 변동 발생 요약 (전주 대비)</div>
-      <ul class='alert-list'><li><strong>[AA VDP] Licensors</strong>: 가입사 +1 / -0</li><li><strong>[AA HEVC] Licensors</strong>: 가입사 +0 / -1</li><li><strong>[AA HEVC] Licensees</strong>: 가입사 +1 / -0</li><li><strong>[AA VVC] Licensees</strong>: 표기변경 1건</li><li><strong>[AA VCL] Licensees</strong>: 가입사 +1 / -0</li></ul>
+      <p style='margin:0; font-size:14px; color:#334155;'>전주 대비 신규 추가, 삭제 또는 표기 변경된 기업이 없습니다.</p>
     </div>
 
     <div class="tabs">
-      <button class='tab-btn active' onclick="openMainTab('overview', this)">전체 요약 (5)</button><button class='tab-btn' onclick="openMainTab('aa_vdp', this)">[AA VDP] <span class='dot-alert'></span></button><button class='tab-btn' onclick="openMainTab('aa_hevc', this)">[AA HEVC] <span class='dot-alert'></span></button><button class='tab-btn' onclick="openMainTab('aa_vvc', this)">[AA VVC] <span class='dot-alert'></span></button><button class='tab-btn' onclick="openMainTab('aa_vcl', this)">[AA VCL] <span class='dot-alert'></span></button><button class='tab-btn' onclick="openMainTab('avanci_video', this)">[Avanci Video] </button>
+      <button class='tab-btn active' onclick="openMainTab('overview', this)">전체 요약 (5)</button><button class='tab-btn' onclick="openMainTab('aa_vdp', this)">[AA VDP] </button><button class='tab-btn' onclick="openMainTab('aa_hevc', this)">[AA HEVC] </button><button class='tab-btn' onclick="openMainTab('aa_vvc', this)">[AA VVC] </button><button class='tab-btn' onclick="openMainTab('aa_vcl', this)">[AA VCL] </button><button class='tab-btn' onclick="openMainTab('avanci_video', this)">[Avanci Video] </button>
     </div>
 
     <div id="overview" class="tab-panel active">
@@ -128,7 +128,7 @@
         
     <div class="summary-card" onclick="openMainTabById('aa_vdp')">
       <div class="s-top">
-        <span class="s-name">[AA VDP] <span class='dot-alert'></span></span>
+        <span class="s-name">[AA VDP] </span>
         <span style="font-size:12px; color:#64748b;">Access Advance</span>
       </div>
       
@@ -136,7 +136,7 @@
           <span class="s-label">Licensors</span>
           <div>
             <strong style="font-size:18px;">48개사</strong><span style='font-size:12px; color:#64748b; margin-left:4px;'>(계열사 3)</span>
-            <span class="pill pill-up" style="margin-left:6px;">+1</span>
+            <span class="pill pill-same" style="margin-left:6px;">변동 없음</span>
           </div>
         </div>
         
@@ -153,7 +153,7 @@
     
     <div class="summary-card" onclick="openMainTabById('aa_hevc')">
       <div class="s-top">
-        <span class="s-name">[AA HEVC] <span class='dot-alert'></span></span>
+        <span class="s-name">[AA HEVC] </span>
         <span style="font-size:12px; color:#64748b;">Access Advance</span>
       </div>
       
@@ -161,7 +161,7 @@
           <span class="s-label">Licensors</span>
           <div>
             <strong style="font-size:18px;">49개사</strong><span style='font-size:12px; color:#64748b; margin-left:4px;'>(계열사 5)</span>
-            <span class="pill pill-down" style="margin-left:6px;">-1</span>
+            <span class="pill pill-same" style="margin-left:6px;">변동 없음</span>
           </div>
         </div>
         
@@ -169,7 +169,7 @@
           <span class="s-label">Licensees</span>
           <div>
             <strong style="font-size:18px;">433개사</strong>
-            <span class="pill pill-up" style="margin-left:6px;">+1</span>
+            <span class="pill pill-same" style="margin-left:6px;">변동 없음</span>
           </div>
         </div>
         
@@ -178,7 +178,7 @@
     
     <div class="summary-card" onclick="openMainTabById('aa_vvc')">
       <div class="s-top">
-        <span class="s-name">[AA VVC] <span class='dot-alert'></span></span>
+        <span class="s-name">[AA VVC] </span>
         <span style="font-size:12px; color:#64748b;">Access Advance</span>
       </div>
       
@@ -194,7 +194,7 @@
           <span class="s-label">Licensees</span>
           <div>
             <strong style="font-size:18px;">53개사</strong>
-            <span class="pill pill-ren" style="margin-left:6px;">표기변경 1</span>
+            <span class="pill pill-same" style="margin-left:6px;">변동 없음</span>
           </div>
         </div>
         
@@ -203,7 +203,7 @@
     
     <div class="summary-card" onclick="openMainTabById('aa_vcl')">
       <div class="s-top">
-        <span class="s-name">[AA VCL] <span class='dot-alert'></span></span>
+        <span class="s-name">[AA VCL] </span>
         <span style="font-size:12px; color:#64748b;">(MPEG LA/VIA LA)</span>
       </div>
       
@@ -219,7 +219,7 @@
           <span class="s-label">Licensees</span>
           <div>
             <strong style="font-size:18px;">617개사</strong>
-            <span class="pill pill-up" style="margin-left:6px;">+1</span>
+            <span class="pill pill-same" style="margin-left:6px;">변동 없음</span>
           </div>
         </div>
         
@@ -251,7 +251,7 @@
       <div class="detail-card">
         <div class="sub-tabs">
         <button class="sub-btn active" onclick="openSubTab('aa_vdp', 'aa_vdp_licensors', this)">
-          Licensors (48개사) <span class='dot-alert'></span>
+          Licensors (48개사) 
         </button>
         
         <button class="sub-btn " onclick="openSubTab('aa_vdp', 'aa_vdp_licensees', this)">
@@ -267,15 +267,15 @@
             </div>
             <div style="text-align:right;">
               <span style="font-size:26px; font-weight:800;">48개사</span>
-              <span class="pill pill-up" style="margin-left:6px;">+1</span>
-              <div style="font-size:12px; color:#64748b;">비교 기준: 2026-12-09 (47개사 · 계열사 3건 별도)</div>
+              <span class="pill pill-same" style="margin-left:6px;">0</span>
+              <div style="font-size:12px; color:#64748b;">비교 기준: 최초 수집 (48개사 · 계열사 3건 별도)</div>
             </div>
           </div>
 
           <div class="diff-grid-3">
             <div class="diff-box">
-              <h4 style="color:var(--green-txt);">🟢 신규 추가 (1건)</h4>
-              <div><span class='tag tag-add'>+ KT Corporation</span></div>
+              <h4 style="color:var(--green-txt);">🟢 신규 추가 (0건)</h4>
+              <div><span class='empty-txt'>신규 추가 기업 없음</span></div>
             </div>
             <div class="diff-box">
               <h4 style="color:var(--red-txt);">🔴 목록 삭제 (0건)</h4>
@@ -288,14 +288,7 @@
           </div>
 
           <h3 class="section-title">📅 누적 주간 변동 이력 (영구 보관)</h3>
-          
-            <div style="max-height: 280px; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 24px;">
-              <table class="history-table" style="margin-bottom: 0;">
-                <thead style="position: sticky; top: 0; z-index: 1;"><tr><th>수집일</th><th>변동 내역 (영구 누적)</th><th>정식 가입사 수</th></tr></thead>
-                <tbody><tr><td style='white-space:nowrap; font-weight:600;'>2026-12-16</td><td><span class='tag tag-add'>+ KT Corporation</span></td><td style='white-space:nowrap;'>48개사</td></tr></tbody>
-              </table>
-            </div>
-            
+          <p class='empty-txt' style='margin-bottom:24px;'>아직 기록된 주간 변동 이력이 없습니다. (다음 주 수집부터 영구 누적됩니다)</p>
 
           <div class="section-title">
             <span>📋 정식 Licensors 명단 (48개사)</span>
@@ -327,7 +320,7 @@
             <div style="text-align:right;">
               <span style="font-size:26px; font-weight:800;">9개사</span>
               <span class="pill pill-same" style="margin-left:6px;">0</span>
-              <div style="font-size:12px; color:#64748b;">비교 기준: 2026-12-09 (9개사)</div>
+              <div style="font-size:12px; color:#64748b;">비교 기준: 최초 수집 (9개사)</div>
             </div>
           </div>
 
@@ -367,11 +360,11 @@
       <div class="detail-card">
         <div class="sub-tabs">
         <button class="sub-btn active" onclick="openSubTab('aa_hevc', 'aa_hevc_licensors', this)">
-          Licensors (49개사) <span class='dot-alert'></span>
+          Licensors (49개사) 
         </button>
         
         <button class="sub-btn " onclick="openSubTab('aa_hevc', 'aa_hevc_licensees', this)">
-          Licensees (433개사) <span class='dot-alert'></span>
+          Licensees (433개사) 
         </button>
         </div>
         
@@ -383,8 +376,8 @@
             </div>
             <div style="text-align:right;">
               <span style="font-size:26px; font-weight:800;">49개사</span>
-              <span class="pill pill-down" style="margin-left:6px;">-1</span>
-              <div style="font-size:12px; color:#64748b;">비교 기준: 2026-12-09 (50개사 · 계열사 5건 별도)</div>
+              <span class="pill pill-same" style="margin-left:6px;">0</span>
+              <div style="font-size:12px; color:#64748b;">비교 기준: 최초 수집 (49개사 · 계열사 5건 별도)</div>
             </div>
           </div>
 
@@ -394,8 +387,8 @@
               <div><span class='empty-txt'>신규 추가 기업 없음</span></div>
             </div>
             <div class="diff-box">
-              <h4 style="color:var(--red-txt);">🔴 목록 삭제 (1건)</h4>
-              <div><span class='tag tag-rem'>- TEST Corporation(Fake Remove)</span></div>
+              <h4 style="color:var(--red-txt);">🔴 목록 삭제 (0건)</h4>
+              <div><span class='empty-txt'>목록 삭제 기업 없음</span></div>
             </div>
             <div class="diff-box">
               <h4 style="color:#92400e;">🔄 표기·사명 변경 (0건)</h4>
@@ -404,14 +397,7 @@
           </div>
 
           <h3 class="section-title">📅 누적 주간 변동 이력 (영구 보관)</h3>
-          
-            <div style="max-height: 280px; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 24px;">
-              <table class="history-table" style="margin-bottom: 0;">
-                <thead style="position: sticky; top: 0; z-index: 1;"><tr><th>수집일</th><th>변동 내역 (영구 누적)</th><th>정식 가입사 수</th></tr></thead>
-                <tbody><tr><td style='white-space:nowrap; font-weight:600;'>2026-12-16</td><td><span class='tag tag-rem'>- TEST Corporation(Fake Remove)</span></td><td style='white-space:nowrap;'>49개사</td></tr></tbody>
-              </table>
-            </div>
-            
+          <p class='empty-txt' style='margin-bottom:24px;'>아직 기록된 주간 변동 이력이 없습니다. (다음 주 수집부터 영구 누적됩니다)</p>
 
           <div class="section-title">
             <span>📋 정식 Licensors 명단 (49개사)</span>
@@ -442,15 +428,15 @@
             </div>
             <div style="text-align:right;">
               <span style="font-size:26px; font-weight:800;">433개사</span>
-              <span class="pill pill-up" style="margin-left:6px;">+1</span>
-              <div style="font-size:12px; color:#64748b;">비교 기준: 2026-12-09 (432개사)</div>
+              <span class="pill pill-same" style="margin-left:6px;">0</span>
+              <div style="font-size:12px; color:#64748b;">비교 기준: 최초 수집 (433개사)</div>
             </div>
           </div>
 
           <div class="diff-grid-3">
             <div class="diff-box">
-              <h4 style="color:var(--green-txt);">🟢 신규 추가 (1건)</h4>
-              <div><span class='tag tag-add'>+ Acer Inc.</span></div>
+              <h4 style="color:var(--green-txt);">🟢 신규 추가 (0건)</h4>
+              <div><span class='empty-txt'>신규 추가 기업 없음</span></div>
             </div>
             <div class="diff-box">
               <h4 style="color:var(--red-txt);">🔴 목록 삭제 (0건)</h4>
@@ -463,14 +449,7 @@
           </div>
 
           <h3 class="section-title">📅 누적 주간 변동 이력 (영구 보관)</h3>
-          
-            <div style="max-height: 280px; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 24px;">
-              <table class="history-table" style="margin-bottom: 0;">
-                <thead style="position: sticky; top: 0; z-index: 1;"><tr><th>수집일</th><th>변동 내역 (영구 누적)</th><th>정식 가입사 수</th></tr></thead>
-                <tbody><tr><td style='white-space:nowrap; font-weight:600;'>2026-12-16</td><td><span class='tag tag-add'>+ Acer Inc.</span></td><td style='white-space:nowrap;'>433개사</td></tr></tbody>
-              </table>
-            </div>
-            
+          <p class='empty-txt' style='margin-bottom:24px;'>아직 기록된 주간 변동 이력이 없습니다. (다음 주 수집부터 영구 누적됩니다)</p>
 
           <div class="section-title">
             <span>📋 정식 Licensees 명단 (433개사)</span>
@@ -494,7 +473,7 @@
         </button>
         
         <button class="sub-btn " onclick="openSubTab('aa_vvc', 'aa_vvc_licensees', this)">
-          Licensees (53개사) <span class='dot-alert'></span>
+          Licensees (53개사) 
         </button>
         </div>
         
@@ -559,7 +538,7 @@
             <div style="text-align:right;">
               <span style="font-size:26px; font-weight:800;">53개사</span>
               <span class="pill pill-same" style="margin-left:6px;">0</span>
-              <div style="font-size:12px; color:#64748b;">비교 기준: 2026-12-09 (53개사)</div>
+              <div style="font-size:12px; color:#64748b;">비교 기준: 최초 수집 (53개사)</div>
             </div>
           </div>
 
@@ -573,20 +552,13 @@
               <div><span class='empty-txt'>목록 삭제 기업 없음</span></div>
             </div>
             <div class="diff-box">
-              <h4 style="color:#92400e;">🔄 표기·사명 변경 (1건)</h4>
-              <div><span class='tag tag-ren'>🔄 ByteDance LLC → ByteDance</span></div>
+              <h4 style="color:#92400e;">🔄 표기·사명 변경 (0건)</h4>
+              <div><span class='empty-txt'>표기·사명 변경 없음</span></div>
             </div>
           </div>
 
           <h3 class="section-title">📅 누적 주간 변동 이력 (영구 보관)</h3>
-          
-            <div style="max-height: 280px; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 24px;">
-              <table class="history-table" style="margin-bottom: 0;">
-                <thead style="position: sticky; top: 0; z-index: 1;"><tr><th>수집일</th><th>변동 내역 (영구 누적)</th><th>정식 가입사 수</th></tr></thead>
-                <tbody><tr><td style='white-space:nowrap; font-weight:600;'>2026-12-16</td><td><span class='tag tag-ren'>🔄 ByteDance LLC → ByteDance</span></td><td style='white-space:nowrap;'>53개사</td></tr></tbody>
-              </table>
-            </div>
-            
+          <p class='empty-txt' style='margin-bottom:24px;'>아직 기록된 주간 변동 이력이 없습니다. (다음 주 수집부터 영구 누적됩니다)</p>
 
           <div class="section-title">
             <span>📋 정식 Licensees 명단 (53개사)</span>
@@ -610,7 +582,7 @@
         </button>
         
         <button class="sub-btn " onclick="openSubTab('aa_vcl', 'aa_vcl_licensees', this)">
-          Licensees (617개사) <span class='dot-alert'></span>
+          Licensees (617개사) 
         </button>
         </div>
         
@@ -623,7 +595,7 @@
             <div style="text-align:right;">
               <span style="font-size:26px; font-weight:800;">34개사</span>
               <span class="pill pill-same" style="margin-left:6px;">0</span>
-              <div style="font-size:12px; color:#64748b;">비교 기준: 2026-12-09 (34개사 · 탈퇴 19건 별도)</div>
+              <div style="font-size:12px; color:#64748b;">비교 기준: 최초 수집 (34개사 · 탈퇴 19건 별도)</div>
             </div>
           </div>
 
@@ -674,15 +646,15 @@
             </div>
             <div style="text-align:right;">
               <span style="font-size:26px; font-weight:800;">617개사</span>
-              <span class="pill pill-up" style="margin-left:6px;">+1</span>
-              <div style="font-size:12px; color:#64748b;">비교 기준: 2026-12-09 (616개사)</div>
+              <span class="pill pill-same" style="margin-left:6px;">0</span>
+              <div style="font-size:12px; color:#64748b;">비교 기준: 최초 수집 (617개사)</div>
             </div>
           </div>
 
           <div class="diff-grid-3">
             <div class="diff-box">
-              <h4 style="color:var(--green-txt);">🟢 신규 추가 (1건)</h4>
-              <div><span class='tag tag-add'>+ Google LLC</span></div>
+              <h4 style="color:var(--green-txt);">🟢 신규 추가 (0건)</h4>
+              <div><span class='empty-txt'>신규 추가 기업 없음</span></div>
             </div>
             <div class="diff-box">
               <h4 style="color:var(--red-txt);">🔴 목록 삭제 (0건)</h4>
@@ -695,14 +667,7 @@
           </div>
 
           <h3 class="section-title">📅 누적 주간 변동 이력 (영구 보관)</h3>
-          
-            <div style="max-height: 280px; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 24px;">
-              <table class="history-table" style="margin-bottom: 0;">
-                <thead style="position: sticky; top: 0; z-index: 1;"><tr><th>수집일</th><th>변동 내역 (영구 누적)</th><th>정식 가입사 수</th></tr></thead>
-                <tbody><tr><td style='white-space:nowrap; font-weight:600;'>2026-12-16</td><td><span class='tag tag-add'>+ Google LLC</span></td><td style='white-space:nowrap;'>617개사</td></tr></tbody>
-              </table>
-            </div>
-            
+          <p class='empty-txt' style='margin-bottom:24px;'>아직 기록된 주간 변동 이력이 없습니다. (다음 주 수집부터 영구 누적됩니다)</p>
 
           <div class="section-title">
             <span>📋 정식 Licensees 명단 (617개사)</span>
@@ -735,7 +700,7 @@
             <div style="text-align:right;">
               <span style="font-size:26px; font-weight:800;">45개사</span>
               <span class="pill pill-same" style="margin-left:6px;">0</span>
-              <div style="font-size:12px; color:#64748b;">비교 기준: 2026-12-09 (45개사)</div>
+              <div style="font-size:12px; color:#64748b;">비교 기준: 최초 수집 (45개사)</div>
             </div>
           </div>
 
