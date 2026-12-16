@@ -1,11 +1,79 @@
 {
-  "aa_vdp_licensors": [],
+  "aa_vdp_licensors": [
+    {
+      "date": "2026-12-16",
+      "added_comp": [
+        "KT Corporation"
+      ],
+      "removed_comp": [],
+      "renamed_comp": [],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 48
+    }
+  ],
   "aa_vdp_licensees": [],
-  "aa_hevc_licensors": [],
-  "aa_hevc_licensees": [],
+  "aa_hevc_licensors": [
+    {
+      "date": "2026-12-16",
+      "added_comp": [],
+      "removed_comp": [
+        "TEST Corporation(Fake Remove)"
+      ],
+      "renamed_comp": [],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 49
+    }
+  ],
+  "aa_hevc_licensees": [
+    {
+      "date": "2026-12-16",
+      "added_comp": [
+        "Acer Inc."
+      ],
+      "removed_comp": [],
+      "renamed_comp": [],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 433
+    }
+  ],
   "aa_vvc_licensors": [],
-  "aa_vvc_licensees": [],
+  "aa_vvc_licensees": [
+    {
+      "date": "2026-12-16",
+      "added_comp": [],
+      "removed_comp": [],
+      "renamed_comp": [
+        {
+          "from": "ByteDance LLC",
+          "to": "ByteDance"
+        }
+      ],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 53
+    }
+  ],
   "aa_vcl_licensors": [],
-  "aa_vcl_licensees": [],
+  "aa_vcl_licensees": [
+    {
+      "date": "2026-12-16",
+      "added_comp": [
+        "Google LLC"
+      ],
+      "removed_comp": [],
+      "renamed_comp": [],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 617
+    }
+  ],
   "avanci_video_licensors": []
 }
