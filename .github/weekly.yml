@@ -1,0 +1,41 @@
+name: Weekly Patent Pool Monitor
+
+on:
+  schedule:
+    # 매주 월요일 00:00 UTC = 한국 시간(KST) 매주 월요일 오전 09:00
+    - cron: '0 0 * * 1'
+  # GitHub 웹사이트에서 [Run workflow] 버튼으로 수동 실행할 수 있게 허용
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies and Playwright browser
+        run: |
+          pip install playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Run monitor script
+        run: python monitor.py
+
+      - name: Commit and push updated dashboard
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add index.html history.json change_logs.json
+          git diff --staged --quiet || git commit -m "chore: 주간 특허풀 가입자 현황 업데이트"
+          git push
