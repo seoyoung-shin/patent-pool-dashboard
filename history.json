@@ -26,7 +26,6 @@
         "Kia Corporation",
         "Koninklijke Philips N.V.",
         "Korea Electronics Technology Institute",
-        "KT Corporation",
         "Kuaishou Technology",
         "Kwangwoon University, Industry-Academic Collaboration Foundation",
         "LX Semicon Co., Ltd.",
@@ -119,7 +118,7 @@
   ],
   "aa_vdp_licensees": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-09",
       "companies": [
         "201 Created Co., Ltd.",
         "Beijing Youku Media Co., Ltd.",
@@ -136,7 +135,7 @@
   ],
   "aa_hevc_licensors": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-09",
       "companies": [
         "ARRIS Enterprises LLC",
         "BlackBerry Limited",
@@ -167,6 +166,7 @@
         "Korean Broadcasting System",
         "Korea Patent Investment Corporation Ltd. (KPIC)",
         "KT Corporation",
+        "TEST Corporation(Fake Remove)",
         "Kwangwoon University, Industry-Academic Collaboration Foundation",
         "LG Electronics Inc.",
         "Microsoft Technology Licensing, LLC",
@@ -199,12 +199,11 @@
   ],
   "aa_hevc_licensees": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-09",
       "companies": [
         "16927947 Canada Inc.",
         "3S System Technology Inc. (fka 3S Pocketnet Tech. Inc.)",
         "A Paul Software",
-        "Acer Inc.",
         "ACTi Corporation",
         "Action Electronics Co., Ltd.",
         "Adobe Inc.",
@@ -706,7 +705,7 @@
   ],
   "aa_vvc_licensees": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-09",
       "companies": [
         "Alibaba Innovation Private Limited",
         "American Future Technology Corp. d/b/a iBuypower",
@@ -715,7 +714,7 @@
         "ATL srl",
         "Beijing Xiaomi Mobile Software Co., Ltd.",
         "Bolin Technology Co., Ltd.",
-        "ByteDance",
+        "ByteDance LLC",
         "Currys Group Limited",
         "Cyberpower Inc.",
         "DX Antenna Co., Ltd.",
@@ -767,7 +766,7 @@
   ],
   "aa_vcl_licensors": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-09",
       "companies": [
         "Alpha Digitech, Inc. [[HEVC]]",
         "Apple Inc. [[HEVC/VVC]]",
@@ -829,7 +828,7 @@
   ],
   "aa_vcl_licensees": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-09",
       "companies": [
         "10bit FX Limited",
         "16927947 Canada Inc.",
@@ -1037,7 +1036,6 @@
         "GLORY LTD.",
         "Glotech Exim Private Limited",
         "GNETSYSTEM.COM",
-        "Google LLC",
         "GoPro, Inc.",
         "Gospell Digital Technology Co., Ltd.",
         "Grass Valley K.K.",
@@ -1454,7 +1452,7 @@
   ],
   "avanci_video_licensors": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-09",
       "companies": [
         "b-com",
         "Blackberry",
