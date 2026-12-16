@@ -1,9 +1,12 @@
 import json
 import os
 import re
+import smtplib
 from difflib import SequenceMatcher
 from datetime import datetime, timezone, timedelta
 from playwright.sync_api import sync_playwright
+from email.mime.text import MIMEText
+from email.mime.multipart import MIMEMultipart
 
 # 한국 시간(KST) 설정
 KST = timezone(timedelta(hours=9))
@@ -850,5 +853,118 @@ html_content = f"""<!DOCTYPE html>
 
 with open("index.html", "w", encoding="utf-8") as f:
     f.write(html_content)
+
+# ==========================================
+# 5. 주간 현황 및 변동 내역 이메일 발송
+# ==========================================
+mail_sender = os.environ.get("MAIL_SENDER")
+mail_password = os.environ.get("MAIL_PASSWORD")
+mail_receiver = os.environ.get("MAIL_RECEIVER")
+
+if mail_sender and mail_password and mail_receiver:
+    print("이메일 리포트 발송 중...")
+    
+    # 1) 특허풀별 가입사 수 요약 테이블 생성
+    summary_rows_html = ""
+    for pdata in dashboard_data:
+        for tkey, tdata in pdata["targets"].items():
+            diff_val = tdata["net_diff"]
+            if diff_val > 0:
+                diff_str = f"<span style='color:#166534; font-weight:bold;'>+{diff_val}</span>"
+            elif diff_val < 0:
+                diff_str = f"<span style='color:#991b1b; font-weight:bold;'>{diff_val}</span>"
+            elif tdata["has_change"]:
+                diff_str = f"<span style='color:#92400e; font-weight:bold;'>변경</span>"
+            else:
+                diff_str = "<span style='color:#94a3b8;'>-</span>"
+
+            sub_txt = f" ({tdata['sub_short_name']} {tdata['sub_count']})" if tdata["sub_count"] > 0 else ""
+            summary_rows_html += f"""
+            <tr>
+              <td style="padding:8px 12px; border-bottom:1px solid #e2e8f0;"><strong>[{pdata['pool_name']}]</strong> {tdata['label']}</td>
+              <td style="padding:8px 12px; border-bottom:1px solid #e2e8f0; text-align:right;"><strong>{tdata['count']}개사</strong><span style="font-size:12px; color:#64748b;">{sub_txt}</span></td>
+              <td style="padding:8px 12px; border-bottom:1px solid #e2e8f0; text-align:center;">{diff_str}</td>
+            </tr>
+            """
+
+    # 2) 상세 변동 내역 섹션 생성
+    detail_diff_html = ""
+    for pdata in dashboard_data:
+        for tkey, tdata in pdata["targets"].items():
+            if tdata["has_change"]:
+                prefix = tdata["sub_tag_prefix"]
+                items = []
+                for c in tdata["added_comp"]:
+                    items.append(f"<li style='color:#166534;'>+ [신규] {clean_display_text(c)}</li>")
+                for s in tdata["added_sub"]:
+                    items.append(f"<li style='color:#047857;'>+ [신규] {prefix} {clean_display_text(s)}</li>")
+                for c in tdata["removed_comp"]:
+                    items.append(f"<li style='color:#991b1b;'>- [삭제] {clean_display_text(c)}</li>")
+                for s in tdata["removed_sub"]:
+                    items.append(f"<li style='color:#be123c;'>- [삭제] {prefix} {clean_display_text(s)}</li>")
+                for r in tdata["renamed_comp"]:
+                    items.append(f"<li style='color:#92400e;'>🔄 [변경] {clean_display_text(r['from'])} → {clean_display_text(r['to'])}</li>")
+                for r in tdata["renamed_sub"]:
+                    items.append(f"<li style='color:#92400e;'>🔄 [변경] {prefix} {clean_display_text(r['from'])} → {clean_display_text(r['to'])}</li>")
+                
+                detail_diff_html += f"""
+                <div style="margin-bottom:14px;">
+                  <div style="font-weight:bold; font-size:14px; color:#1e293b; margin-bottom:4px;">[{pdata['pool_name']}] {tdata['label']}</div>
+                  <ul style="margin:0; padding-left:18px; font-size:13px; line-height:1.6;">{''.join(items)}</ul>
+                </div>
+                """
+
+    if not detail_diff_html:
+        detail_diff_html = "<p style='font-size:13px; color:#64748b; margin:0;'>전주 대비 신규 추가, 삭제 또는 표기 변경된 기업이 없습니다.</p>"
+
+    # 3) 이메일 본문 조립
+    subject_tag = f"변동 {len(alert_items)}건 발생" if alert_items else "변동 없음"
+    email_subject = f"[특허풀 동향] {today_str} 주간 가입자 현황 ({subject_tag})"
+    dashboard_url = "https://seoyoung-shin.github.io/patent-pool-dashboard/"
+
+    email_body = f"""
+    <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 640px; margin: 0 auto; color: #0f172a;">
+      <h2 style="font-size: 18px; border-bottom: 2px solid #2563eb; padding-bottom: 10px;">📊 주간 특허풀 가입자 현황 리포트 ({today_str})</h2>
+      
+      <h3 style="font-size: 15px; margin-top: 20px; color: #1e40af;">1. 금주 변동 상세 내역</h3>
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px;">
+        {detail_diff_html}
+      </div>
+
+      <h3 style="font-size: 15px; margin-top: 24px; color: #1e40af;">2. 특허풀별 가입사 현황 요약</h3>
+      <table style="width: 100%; border-collapse: collapse; font-size: 13px; border: 1px solid #e2e8f0;">
+        <thead>
+          <tr style="background: #f1f5f9; color: #475569;">
+            <th style="padding: 8px 12px; text-align: left; border-bottom: 1px solid #e2e8f0;">특허풀 / 구분</th>
+            <th style="padding: 8px 12px; text-align: right; border-bottom: 1px solid #e2e8f0;">정식 가입사 수</th>
+            <th style="padding: 8px 12px; text-align: center; border-bottom: 1px solid #e2e8f0;">전주 대비</th>
+          </tr>
+        </thead>
+        <tbody>
+          {summary_rows_html}
+        </tbody>
+      </table>
+
+      <div style="margin-top: 24px; text-align: center;">
+        <a href="{dashboard_url}" style="display: inline-block; background: #2563eb; color: #ffffff; text-decoration: none; padding: 10px 20px; border-radius: 6px; font-size: 13px; font-weight: bold;">대시보드에서 전체 명단 보기 →</a>
+      </div>
+      <p style="font-size: 11px; color: #94a3b8; margin-top: 20px; text-align: center;">수집 시각: {now_time_str}</p>
+    </div>
+    """
+
+    try:
+        msg = MIMEMultipart("alternative")
+        msg["Subject"] = email_subject
+        msg["From"] = mail_sender
+        msg["To"] = mail_receiver
+        msg.attach(MIMEText(email_body, "html", "utf-8"))
+
+        receivers = [r.strip() for r in mail_receiver.split(",") if r.strip()]
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+            server.login(mail_sender, mail_password)
+            server.sendmail(mail_sender, receivers, msg.as_string())
+        print("  -> 이메일 발송 성공!")
+    except Exception as e:
+        print(f"  -> 이메일 발송 실패: {e}")
 
 print(f"[{today_str}] 완료: index.html, history.json, change_logs.json 갱신됨")
