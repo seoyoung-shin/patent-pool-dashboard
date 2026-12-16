@@ -8,6 +8,7 @@ from playwright.sync_api import sync_playwright
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 
+
 # 한국 시간(KST) 설정
 KST = timezone(timedelta(hours=9))
 today_str = datetime.now(KST).strftime("%Y-%m-%d")
@@ -820,6 +821,15 @@ html_content = f"""<!DOCTYPE html>
     </div>
 
     {detail_panels_html}
+
+    <!-- 일일 뉴스 섹션 -->
+    <div style="background:#ffffff; border-radius:12px; padding:24px; box-shadow:0 1px 3px rgba(0,0,0,0.06); margin-top:24px; border:1px solid #e2e8f0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+        <h2 style="margin:0; font-size:18px; color:#0f172a;">📰 최신 특허풀·코덱 뉴스 (매일 업데이트)</h2>
+        <span id="news-updated-at" style="font-size:12px; color:#64748b;">뉴스 불러오는 중...</span>
+      </div>
+      <div id="news-container"></div>
+    </div>
   </div>
 
   <script>
@@ -846,6 +856,31 @@ html_content = f"""<!DOCTYPE html>
         item.style.display = item.innerText.toLowerCase().includes(keyword) ? '' : 'none';
       }});
     }}
+
+    fetch('news.json?t=' + new Date().getTime())
+      .then(res => res.json())
+      .then(data => {{
+        document.getElementById('news-updated-at').textContent = '기준: ' + data.updated_at;
+        const container = document.getElementById('news-container');
+        if (!data.articles || data.articles.length === 0) {{
+          container.innerHTML = '<p style="color:#64748b; font-size:14px;">최근 7일간 수집된 관련 뉴스가 없습니다.</p>';
+          return;
+        }}
+        container.innerHTML = data.articles.map(n => {{
+          const tags = n.tags.map(t =>
+            `<span style="display:inline-block; background:#eff6ff; color:#1d4ed8; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; margin-right:6px;">#${{t}}</span>`
+          ).join('');
+          return `
+            <div style="padding:14px 0; border-bottom:1px solid #e2e8f0;">
+              <div style="margin-bottom:6px;">${{tags}}<span style="font-size:12px; color:#64748b;">${{n.source}} · ${{n.date}}</span></div>
+              <a href="${{n.link}}" target="_blank" rel="noopener noreferrer" style="font-size:15px; font-weight:600; color:#0f172a; text-decoration:none; line-height:1.4;">${{n.title}} ↗</a>
+            </div>
+          `;
+        }}).join('');
+      }})
+      .catch(() => {{
+        document.getElementById('news-updated-at').textContent = '뉴스 데이터 준비 중';
+      }});
   </script>
 </body>
 </html>

@@ -1,0 +1,34 @@
+name: Daily Patent & Codec News
+
+on:
+  schedule:
+    # 매일 22:30 UTC = 한국 시간(KST) 매일 오전 07:30
+    - cron: '30 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch daily news
+        run: python fetch_news.py
+
+      - name: Commit and push news.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add news.json
+          git diff --staged --quiet || git commit -m "chore: 일일 특허풀·코덱 뉴스 업데이트"
+          git push
