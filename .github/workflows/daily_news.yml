@@ -2,8 +2,8 @@ name: Daily Patent & Codec News
 
 on:
   schedule:
-    # 매일 22:30 UTC = 한국 시간(KST) 매일 오전 07:30
-    - cron: '30 22 * * *'
+    # 매일 21:13 UTC = 한국 시간(KST) 매일 오전 06:13
+    - cron: '13 21 * * *'
   workflow_dispatch:
 
 permissions:
