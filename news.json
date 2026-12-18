@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17 11:40 KST",
+  "updated_at": "2026-12-18 09:35 KST",
   "articles": [
+    {
+      "title": "Via intros unified AAC, MPEG-H 3D Audio licence agreement",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTItOWFrNmlzMGNTUnhhX0ZwUC1rbVp5R05HdDk0amJCaHU4SGtnOEVUdUU1dWYzLTFJazM0M3pjVE1aQlNRWlJ2VEsycDQzUEFLaS1yUTZpdkxISmxpcnNvZV95REdKQTQwODEyUTlUM0phdHFmbTh4ZWRkbjNDcWFSQ18xZVVzUnRMWlhVV2FwWGVQQ2FINFZKWDJrVWQ2?oc=5",
+      "source": "Telecompaper",
+      "date": "2026-12-17",
+      "timestamp": 1797508063.0,
+      "tags": [
+        "Industry News"
+      ]
+    },
+    {
+      "title": "Google is preparing Android 18 for the AV2 video codec",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1dQLXBjQm0tVVdlVkdCUHQwYWozdFFUQWU4ZTZtdzlpZVBzcVBQZlZkMFhyajA5QWJGRzFsOG5jbUdYd3ZzNlZncVAwcTdzd1YtdXNIQ0lxb1RqSndLMWtDcVNvUFFKY2hzcUFaZ1A4TkFqdUd4cmF2X1dLM1NVb19hNG9OcGRKb1dmNkJ6cWRMeVdkamc?oc=5",
+      "source": "mediasat.info",
+      "date": "2026-12-17",
+      "timestamp": 1797503788.0,
+      "tags": [
+        "AV2"
+      ]
+    },
     {
       "title": "Patent Litigation Comparative Guide",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeF9JbkcyUW55Z2V4eHdLVXMweWpMWDNJUXEwenE5T3lxYlE2RFZOcndkUUZnQnEwcXF4ekh0TVc0TUhfVDhtenpubl8wTlhZQjhaZVRZVmU3aTZSZXNtZm5FOHBoR1d3ZERzN0szYVJJVkpJZVFhQjB0Tjl6cGlyYjAwZ0hWWEdKcWo1N0ZsSU5xVVFSa0tHYmJ4NHBoZjNvWkN6NHRPeHlEQXFHb3EtZXB3?oc=5",
@@ -69,16 +89,6 @@
       "timestamp": 1797233259.0,
       "tags": [
         "Industry News"
-      ]
-    },
-    {
-      "title": "Open Broadcast Systems Launches C-200 Ultra HEVC Contribution Encoder",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWndHMTdlMG5mRldiQmRYYWg5cmJJMmRWZWhEd0FXWEhFYVQ3UTVUN2ZMeUg4Nkk1eFdsUDhNRThfa3lzbTdaLXVNa2JfaDU0MHBOVWw0NjQyVndlOGc3LUJuM2VpU3p5S29OZEpqcmtEWXRYWW8yYVNsbDBxQUJRZ1VFcThJMlpTbEFrVkFaVVhLTU10NkZmTW1DZktFVXBVbDg5QjY3UlNXUDB4RVE?oc=5",
-      "source": "Sports Video Group",
-      "date": "2026-12-11",
-      "timestamp": 1796998032.0,
-      "tags": [
-        "HEVC"
       ]
     }
   ]
