@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-18 09:35 KST",
+  "updated_at": "2026-12-19 09:29 KST",
   "articles": [
+    {
+      "title": "Disney+ restores 4K on select devices by switching codec",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DLUFQLUo0UWJSRjRhZ1I5RFY4NS1YRVdlWkVyOFlCLVlrQk9fV3JDd29fTnBtY2pIRWhNRnZxUXZlR2pEeW9fbGF2bENDYkhzakdZdkxYQTd0LXRoakJETEdXRG9wZ3ZjeTMtVDE2bXRJam9KODhQTENR?oc=5",
+      "source": "FlatpanelsHD",
+      "date": "2026-12-18",
+      "timestamp": 1797576280.0,
+      "tags": [
+        "Industry News"
+      ]
+    },
     {
       "title": "Via intros unified AAC, MPEG-H 3D Audio licence agreement",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTItOWFrNmlzMGNTUnhhX0ZwUC1rbVp5R05HdDk0amJCaHU4SGtnOEVUdUU1dWYzLTFJazM0M3pjVE1aQlNRWlJ2VEsycDQzUEFLaS1yUTZpdkxISmxpcnNvZV95REdKQTQwODEyUTlUM0phdHFmbTh4ZWRkbjNDcWFSQ18xZVVzUnRMWlhVV2FwWGVQQ2FINFZKWDJrVWQ2?oc=5",
@@ -67,16 +77,6 @@
       "source": "Softonic",
       "date": "2026-12-14",
       "timestamp": 1797272496.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "Android 18 Quietly Preps AV2 Video Support to Fix Blurry Mobile Streams",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNGYybWVsSWFDZTN6TkphUUlRNzFLdmhrVHVhR3Z2WVpId192eDdMLVpDOVFHVGIyRV9YWlZpVnlGWW1rZG5ETExpcUo3djYtS1I2U0REZDZXRXM1THNsal9WM1BvQTlRTkNjdV9udnpIVkh6SGJWeXFhX1YxdEZHMzFETkpKRVpVV0RwWkE2RGRtaWJRMDBJ?oc=5",
-      "source": "Android Headlines",
-      "date": "2026-12-14",
-      "timestamp": 1797258773.0,
       "tags": [
         "AV2"
       ]
