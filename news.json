@@ -1,14 +1,44 @@
 {
-  "updated_at": "2026-12-19 09:29 KST",
+  "updated_at": "2026-12-20 08:52 KST",
   "articles": [
     {
-      "title": "Disney+ restores 4K on select devices by switching codec",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DLUFQLUo0UWJSRjRhZ1I5RFY4NS1YRVdlWkVyOFlCLVlrQk9fV3JDd29fTnBtY2pIRWhNRnZxUXZlR2pEeW9fbGF2bENDYkhzakdZdkxYQTd0LXRoakJETEdXRG9wZ3ZjeTMtVDE2bXRJam9KODhQTENR?oc=5",
-      "source": "FlatpanelsHD",
-      "date": "2026-12-18",
-      "timestamp": 1797576280.0,
+      "title": "SVT-AV2 Encoder Goes Public, but Give It 16 Threads and It Uses Fewer Than Three",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0llQWUzV21YVkRURDFMc3pPMGdwY0k1N1BpSGtXUTJXanhzZnBZZVBpYjhyd2MtcXowUkdtcTFYRmtReDlaNmE1ZWpSZXBKOFkwNWtYMWo0ZV9oNlFSaDdkVzY0UzhrS1p2TmpPVV9hTlkwMjBjNWFLbEVPYVltSU5zZld6N3RGU0EwRjQydTU1aVJkNG5DSnh2RU5WZ0hRNkZFamxYQTJ0Zlk?oc=5",
+      "source": "Hardware Busters",
+      "date": "2026-12-19",
+      "timestamp": 1797696529.0,
       "tags": [
-        "Industry News"
+        "AV2"
+      ]
+    },
+    {
+      "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oRWRnZFJYMVNLQktCQlRFbEV4UE1yaTlGRkI4Ui1SR0tpblk5V0VJdVM4amNFdEdvQ0pWUHQ1S3AzOXN2c3RHVHotREU1TE45SzgxN1dGN19BRlU?oc=5",
+      "source": "Phoronix",
+      "date": "2026-12-19",
+      "timestamp": 1797691140.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "AOMedia releases open-source SVT-AV2 video encoder",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY0pBN0xNbkFhZ0hyQTJ3QUdzUVJPUDVvemVzbUhBTmhTTnUxb202cUZKeWo0N3N1Mk9hSExfX0pSYVlkZ2ZENVlsMC1TM3liZ1JxWlRmLXFtTlNhS1VvTl9pemRDWDhvYU95bm8tdDd3UkVDWW9ZSG9HODFkSzRQWF9OWTE?oc=5",
+      "source": "VideoCardz.com",
+      "date": "2026-12-19",
+      "timestamp": 1797689202.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "InterDigital to demonstrate VVC multilayer coding at IBC 2026",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdjBYTzltVElORlg4OE5KRVB0WlpGczM2NTVmTVpWcjhpdVNmaU5ESmdlZXlhVUUtSU1pRUVrZWRHVGN2Z2lDTFBhS1E2SUgzNlA2YXJUZG1LaEp6WWZPYmFrWDI2TXhFcUVjOEhpWnhuUGtZWC1FU0dzN0xvMXhJdTJkYW10aUI5WHR2N0VEZXg5TGdSV2Nta0dpZWZIRG9vMzZ5WW5EcVViTjNFMmpSTEdjQQ?oc=5",
+      "source": "scanx.trade",
+      "date": "2026-12-18",
+      "timestamp": 1797621731.0,
+      "tags": [
+        "VVC"
       ]
     },
     {
@@ -67,26 +97,6 @@
       "source": "Legal 500",
       "date": "2026-12-15",
       "timestamp": 1797328955.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "Android 18 Beta 1 now lays AV2 groundwork, but playback must wait",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzlIaVZvd0N3dEp3Z3dROFV4YlNzTkVPUWppN3M5azB5cWl6TTFzbE12MnlnQW5TWmJyWDJhZ2I4NXBFRHdMM0wzclROX19aNTFCeW9rVmJjZnJMWHVHeEdEODYzT0Rmb0lBcWx1MWdTUFg0SmVGNVVFakc2RUxtN2lVUm44VFJ5RHZ4ZjZSVXh1ejBjWmlCQmdRbTV4UQ?oc=5",
-      "source": "Softonic",
-      "date": "2026-12-14",
-      "timestamp": 1797272496.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "Android 18 could stop streaming videos from going blurry every time your signal dips",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVdvRUhvZl9NSzNGQzZ4eFJoMVViMFhNMHE1YV9QTlBIOFM1dG9LeDQ0S2xBeTNFWkVoV2Jab283TmRxX3UxVGl0Y1ZzSmQwbnZHNWZ1Ynk4bzlnSndGQjBMZkRMZ25jdlN5TzlSNjlveWZrNXgxV3ZKLWktRTRlQ0otNlpqQUxWdkxtNHB4NkpmTmk0LVY2c3d2RG5Eek95YUtjamdmbExvRUNxZTE1cHFDM1VSWEh2blVtb0s0UQ?oc=5",
-      "source": "Digital Trends",
-      "date": "2026-12-14",
-      "timestamp": 1797233259.0,
       "tags": [
         "Industry News"
       ]
