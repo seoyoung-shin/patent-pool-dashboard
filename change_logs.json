@@ -1,8 +1,36 @@
 {
-  "aa_vdp_licensors": [],
+  "aa_vdp_licensors": [
+    {
+      "date": "2026-12-21",
+      "added_comp": [
+        "Alpha Digitech, Inc.",
+        "NTT, Inc.",
+        "Sungkyunkwan University Research & Business Foundation"
+      ],
+      "removed_comp": [],
+      "renamed_comp": [],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 51
+    }
+  ],
   "aa_vdp_licensees": [],
   "aa_hevc_licensors": [],
-  "aa_hevc_licensees": [],
+  "aa_hevc_licensees": [
+    {
+      "date": "2026-12-21",
+      "added_comp": [],
+      "removed_comp": [
+        "Beacon Inc."
+      ],
+      "renamed_comp": [],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 432
+    }
+  ],
   "aa_vvc_licensors": [],
   "aa_vvc_licensees": [],
   "aa_vcl_licensors": [],
