@@ -1,12 +1,32 @@
 {
-  "updated_at": "2026-12-21 09:23 KST",
+  "updated_at": "2026-12-22 11:40 KST",
   "articles": [
     {
-      "title": "Better video quality without eating through your data? AV2 could make it happen",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1lPNVEyNnFpNFh1RmwteEpHcVZSZXVnWVk3MmUxSTh0MUc2OTJOY19zckVHaU40YVlFY0x2ZzlQV3pUZldXNFZ6eWt1ZzhaamJvTEZVbUl1cjJWbmZvTlhRWXJjRmZ1ZGk1Y3pEb29PaGtRd3JGcGxyTnBrS054bDhOSExkVkRFb3pSUk1pUlh6Y1hGRlZwUl9jVXR3elhLYkE?oc=5",
-      "source": "Digital Trends",
+      "title": "The first open-source AV2 video encoder is here",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFdaTFpzZzk3V0V0Q0RWVFVoSHg4UEZWU2RCaXI0ME8ybWd1Y3ZFN0VSNDhBbXlpcHlSLW1uZ0puNXVnZjVEellfX3F2VVB5LUZxNWM0dXp3dzJrb0xzWkJkdzB2N3Vob2tlU0tILW9iYW5yZTVwQS1URjh3ZE9faWZTRXM1blFPTHFWeEtR?oc=5",
+      "source": "Adafruit",
+      "date": "2026-12-21",
+      "timestamp": 1797887804.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "SVT-AV2, an Open-Source Encoder for the AV2 Video Codec, Is Released on GitHub",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCZHVGbHdXQlhEOWdoUk11czZtcG9SSXBPd1dBa2Rlekw3M2xqdDBpSVUzTURSMzhMSDY2NFZEOFk4SWlpYmtoM2NGNXY4czd1OHRpZ3g5RE1zbzhuaXBIM2p3?oc=5",
+      "source": "XenoSpectrum",
+      "date": "2026-12-21",
+      "timestamp": 1797815216.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "AOMedia releases open‑source SVT‑AV2 encoder promising 30% bandwidth savings",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTB6VU9fajFTRnFncktRTE5XVVR0bzBQcEFJSUw0RDNURjVvMl9Ib0hiQXRSam0xOGhfVUlMU0tFbUZSRmpRZ2lkYmlpNTI3S09GUTB3VldPc2NZQkxRSHJVajc2cmR4a2ZKaEV5WHJfeW9iZlNKc1kyWmlxazVsQmk2cXRudzNiUjBwTjRPRG1VYTREYVBkbTJ3Z1hWS2Z0RUxSYTFQc3Uyd2gtaUE?oc=5",
+      "source": "TechTimes Vietnam",
       "date": "2026-12-20",
-      "timestamp": 1797798950.0,
+      "timestamp": 1797801904.0,
       "tags": [
         "AV2"
       ]
@@ -32,16 +52,6 @@
       ]
     },
     {
-      "title": "SVT-AV2 v0.1-rc2 Goes Public: Early Encoder Tests and Missing Features",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFVmVE9Pdk10LTNLN1ZvWmxvaGZIbTRQQjVDdmNMME1md1JUalYzNjNuS0RiWHNmX2E1ZU9FVVMtRXM3WUlwWE85Q1V3QjhOWWtMRGdISjdib3pWc2FYYVpkVFpBNVQ3UE92SW55TURYaTJkRVdBRXJtRm5FdVFzbUFQVjJMOGNRdlpTME9wQWNsdGNERWdlR0tKSnFzLUNQWEtaVEhtcllRQTQ?oc=5",
-      "source": "Windows Forum",
-      "date": "2026-12-20",
-      "timestamp": 1797781954.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
       "title": "Intel-backed open-source AV2 encoder is now available for testing — AOMedia claims AV2 is typically 30% more efficient than AV1",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVTRud0Rycnc0QXlXQkoxUXlCVFJ2d0trdUJCV19NWlFlWkZOdGdSQXFZU2tQUGI1cHpteG9CaG5mZXpKR2VPdkZsTE5XZzlOMXpPUTNCMmxtNmw0SkZUUkpnalBSak5JWlBwdHZha1lJc3lDendDVjUyNUNkaDZkcmRNUjJuNE9pby1tWThuMHBjMDJyM2k3d3hfVnRlakozeDQ3eUdQTHF1SGE5ak9RNnJaMnFjdHRORi1ON0tqRnRISkoyZEU3RE93TEswUXdzN3JacENBTWpHQ1NGczFKbHc5Z0dqZC1yTW1wZi11cE15NEt5ZjVNQjgxRDk0cENWUVdMcGhwb2s0X0hJa05ZZ3FzNVJkNUlI?oc=5",
       "source": "Tom's Hardware",
@@ -50,26 +60,6 @@
       "tags": [
         "AV1",
         "AV2"
-      ]
-    },
-    {
-      "title": "SVT-AV2 Encoder Goes Public, but Give It 16 Threads and It Uses Fewer Than Three",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0llQWUzV21YVkRURDFMc3pPMGdwY0k1N1BpSGtXUTJXanhzZnBZZVBpYjhyd2MtcXowUkdtcTFYRmtReDlaNmE1ZWpSZXBKOFkwNWtYMWo0ZV9oNlFSaDdkVzY0UzhrS1p2TmpPVV9hTlkwMjBjNWFLbEVPYVltSU5zZld6N3RGU0EwRjQydTU1aVJkNG5DSnh2RU5WZ0hRNkZFamxYQTJ0Zlk?oc=5",
-      "source": "Hardware Busters",
-      "date": "2026-12-19",
-      "timestamp": 1797696529.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "FSP launches ATX power supplies with built-in batteries for desktop PCs",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYW80RkJUekcxMVZQdWdNNjkwY3JhWXl2RjYteF9WbVozeDVIaDNkZzZNS3VURW5hN3lmRXlGVDlRby1MVmlHYkxCZWthWkpIa3Noc1FRTHJLdEhuQjVaYmtMNW5vcThSNURIb3ppUGVNQ2dsYTNybUo5VjAwRWNoMmJfaU5UUGU2LTVzRDdyQ2xEVW1qZ05PcUNKR3NVZUVX?oc=5",
-      "source": "VideoCardz.com",
-      "date": "2026-12-19",
-      "timestamp": 1797693417.0,
-      "tags": [
-        "Industry News"
       ]
     },
     {
@@ -93,16 +83,6 @@
       ]
     },
     {
-      "title": "InterDigital to demonstrate VVC multilayer coding at IBC 2026",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdjBYTzltVElORlg4OE5KRVB0WlpGczM2NTVmTVpWcjhpdVNmaU5ESmdlZXlhVUUtSU1pRUVrZWRHVGN2Z2lDTFBhS1E2SUgzNlA2YXJUZG1LaEp6WWZPYmFrWDI2TXhFcUVjOEhpWnhuUGtZWC1FU0dzN0xvMXhJdTJkYW10aUI5WHR2N0VEZXg5TGdSV2Nta0dpZWZIRG9vMzZ5WW5EcVViTjNFMmpSTEdjQQ?oc=5",
-      "source": "scanx.trade",
-      "date": "2026-12-18",
-      "timestamp": 1797621731.0,
-      "tags": [
-        "VVC"
-      ]
-    },
-    {
       "title": "Via intros unified AAC, MPEG-H 3D Audio licence agreement",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTItOWFrNmlzMGNTUnhhX0ZwUC1rbVp5R05HdDk0amJCaHU4SGtnOEVUdUU1dWYzLTFJazM0M3pjVE1aQlNRWlJ2VEsycDQzUEFLaS1yUTZpdkxISmxpcnNvZV95REdKQTQwODEyUTlUM0phdHFmbTh4ZWRkbjNDcWFSQ18xZVVzUnRMWlhVV2FwWGVQQ2FINFZKWDJrVWQ2?oc=5",
       "source": "Telecompaper",
@@ -120,36 +100,6 @@
       "timestamp": 1797503788.0,
       "tags": [
         "AV2"
-      ]
-    },
-    {
-      "title": "Patent Litigation Comparative Guide",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeF9JbkcyUW55Z2V4eHdLVXMweWpMWDNJUXEwenE5T3lxYlE2RFZOcndkUUZnQnEwcXF4ekh0TVc0TUhfVDhtenpubl8wTlhZQjhaZVRZVmU3aTZSZXNtZm5FOHBoR1d3ZERzN0szYVJJVkpJZVFhQjB0Tjl6cGlyYjAwZ0hWWEdKcWo1N0ZsSU5xVVFSa0tHYmJ4NHBoZjNvWkN6NHRPeHlEQXFHb3EtZXB3?oc=5",
-      "source": "Legal 500",
-      "date": "2026-12-16",
-      "timestamp": 1797409053.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRE5NOV9uZlJyLU9KWGw5YV9zVWJrcVJiclE1TXhnb2hzb3FjWmdramhyaThybmtscERnSjg0ZldWZ3lld1VTc1UtdDBfekZRZmptX2RtUHNKZDloYmlZVW85cjBOV2ppQWhZdzhJTUtzT29UX2ttWGg2ZmVQQUF1b181NGxfS2RyYXF3NzFwTUtma3dfaFYwVE1WN3h2ME84RDFCMDNFRzJ2QW1rTm80QVVTVk9YU1A5VV83dzNja3dMY052bmc?oc=5",
-      "source": "samsung.com",
-      "date": "2026-12-15",
-      "timestamp": 1797375600.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "Leak points to a new Nvidia Shield TV with 4GB RAM, Android 16, and AV1 Dolby Vision",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMHFMdGE5V2lEdUNLTS1ZME1vSXhqTnNUNWFocTAxWmkzMl9PS2RwMWM3ZTlYMW13VzlhamdKRkxvODNMNVFtQ1EyM1NZZGw5djdnZ1RfdW9uX0tNa3E2STZVZVJ1RHJid29tM0FQTEp6X01ENjJSWG13MzBqZGRJdUluTW5pNnE3SG1nUUEtZHpnanpOMU1ydUZJZ0dCdXFiWko2NEVoYkpwVHZ2?oc=5",
-      "source": "AFTVnews",
-      "date": "2026-12-15",
-      "timestamp": 1797360798.0,
-      "tags": [
-        "AV1"
       ]
     }
   ]
