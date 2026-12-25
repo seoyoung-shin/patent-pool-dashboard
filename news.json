@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-24 10:29 KST",
+  "updated_at": "2026-12-25 10:20 KST",
   "articles": [
+    {
+      "title": "A development version of 'SVT-AV2,' an open-source encoder for the 'AV2' video codec, which boasts approximately 30% higher compression efficiency than AV1, has been released.",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ad1Itd3o5bkdGZEo3Wnh2el9DS1JwMDRUc0lXUVZpX0s2eW5KbTlnZGxIU0h4c2FOa0IxMzdlbXlGOHV0V2FSNHM2WktXTThKRUtxT05JblBOMW9uTFB3?oc=5",
+      "source": "GIGAZINE",
+      "date": "2026-12-24",
+      "timestamp": 1798149600.0,
+      "tags": [
+        "AV1",
+        "AV2"
+      ]
+    },
+    {
+      "title": "4 alternatives to the Nvidia Shield TV Pro worth using",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckd3dWVoRFdVNE1vUElLeTVDeEdraXQ2VVNfT3UtWF9CQXFKbmpxUHVKclJhX05RQWdLeXpHOERPSGVoMGt0LTRJUlRMZlAyTlllMTBmVHdRRS1oSW9NTVlhRmZoNTU4LXNkUmw0UXI1eXJfbThaYXd4cXBHYzgydWhtYmVRTEVB?oc=5",
+      "source": "Pocket-lint",
+      "date": "2026-12-24",
+      "timestamp": 1798131679.0,
+      "tags": [
+        "Industry News"
+      ]
+    },
+    {
+      "title": "Realme 17 Ultra Malaysian Variant Receives GCF Certification Revealing Connectivity Specs Ahead of Launch",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUzh4Q252V2w3MjFhdHpRMWlqOWZIMlViNXBWR1Q4bkQ0Wnlmc0NLOE9qTFhhbjBrZmN5X0RVY2k1bFJiTG1PV1hHemN5aXNtbVZRQXdrWGpWWFFzdHR6WWdNbFJ3eWJBZG5aUlFVOW1OaUcyOEkyM1Jab281emVuVTc3cmZFd2J5WDdUX2tkblpfd0Z5WnVrTV90VnV5UnpuRUNQMVd4MXdGVkZzWS00SHd5VjVxckJ2RHFMeExHeU53WThLcTZVaThWVW1ZOEpKaVlfdDJoNFVlQ1l1T1l4cGdCR3hOUQ?oc=5",
+      "source": "The Tech Outlook",
+      "date": "2026-12-24",
+      "timestamp": 1798084007.0,
+      "tags": [
+        "Industry News"
+      ]
+    },
     {
       "title": "Panasonic Secures Permanent Injunction Against HMD In Brazil, Court Reaffirms Legitimacy Of Pool-only Licensing Offer",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbUNmR2dMQ0c4dERzcnlFSWx0dmZZbFhuOGhlWDVSNkV3a2tFWmlhUXMxdkxRZHkxVE15cThIWU5HcF9kVUFEVUMyckFyMkQyR1pmUUluVjlMOXJjSFhER3l4RXRXVmtjSFl6Zm1odUFfT3d6T1hlVHltR2NxcGViSWFLZ010Z01MeWlqUUtQLTYxeEpkS19uZnJ5VkxQRDNUNGpiTGRGWVBYaVJ2U1ZmeDhxeTVwbE91Y3BIT2hWUVpJN2tOVVBGVklIUC10SU5lclF4TWpiRDlWV1R2UDBiZERXZWE0a0oxU09SVTkxeGV3WkJxSnA5MktFX2IyM2JfcFZRMUxaV1pqNFdhNndUWA?oc=5",
@@ -119,37 +150,6 @@
       "timestamp": 1797785326.0,
       "tags": [
         "AV2"
-      ]
-    },
-    {
-      "title": "SVT-AV2 v0.1-rc2 Goes Public: Early Encoder Tests and Missing Features",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFVmVE9Pdk10LTNLN1ZvWmxvaGZIbTRQQjVDdmNMME1md1JUalYzNjNuS0RiWHNmX2E1ZU9FVVMtRXM3WUlwWE85Q1V3QjhOWWtMRGdISjdib3pWc2FYYVpkVFpBNVQ3UE92SW55TURYaTJkRVdBRXJtRm5FdVFzbUFQVjJMOGNRdlpTME9wQWNsdGNERWdlR0tKSnFzLUNQWEtaVEhtcllRQTQ?oc=5",
-      "source": "Windows Forum",
-      "date": "2026-12-20",
-      "timestamp": 1797781954.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "Intel-backed open-source AV2 encoder is now available for testing — AOMedia claims AV2 is typically 30% more efficient than AV1",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVTRud0Rycnc0QXlXQkoxUXlCVFJ2d0trdUJCV19NWlFlWkZOdGdSQXFZU2tQUGI1cHpteG9CaG5mZXpKR2VPdkZsTE5XZzlOMXpPUTNCMmxtNmw0SkZUUkpnalBSak5JWlBwdHZha1lJc3lDendDVjUyNUNkaDZkcmRNUjJuNE9pby1tWThuMHBjMDJyM2k3d3hfVnRlakozeDQ3eUdQTHF1SGE5ak9RNnJaMnFjdHRORi1ON0tqRnRISkoyZEU3RE93TEswUXdzN3JacENBTWpHQ1NGczFKbHc5Z0dqZC1yTW1wZi11cE15NEt5ZjVNQjgxRDk0cENWUVdMcGhwb2s0X0hJa05ZZ3FzNVJkNUlI?oc=5",
-      "source": "Tom's Hardware",
-      "date": "2026-12-20",
-      "timestamp": 1797780518.0,
-      "tags": [
-        "AV1",
-        "AV2"
-      ]
-    },
-    {
-      "title": "FSP launches ATX power supplies with built-in batteries for desktop PCs",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYW80RkJUekcxMVZQdWdNNjkwY3JhWXl2RjYteF9WbVozeDVIaDNkZzZNS3VURW5hN3lmRXlGVDlRby1MVmlHYkxCZWthWkpIa3Noc1FRTHJLdEhuQjVaYmtMNW5vcThSNURIb3ppUGVNQ2dsYTNybUo5VjAwRWNoMmJfaU5UUGU2LTVzRDdyQ2xEVW1qZ05PcUNKR3NVZUVX?oc=5",
-      "source": "VideoCardz.com",
-      "date": "2026-12-19",
-      "timestamp": 1797693417.0,
-      "tags": [
-        "Industry News"
       ]
     }
   ]
