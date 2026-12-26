@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:20 KST",
+  "updated_at": "2026-12-26 10:11 KST",
   "articles": [
     {
       "title": "A development version of 'SVT-AV2,' an open-source encoder for the 'AV2' video codec, which boasts approximately 30% higher compression efficiency than AV1, has been released.",
@@ -13,33 +13,13 @@
       ]
     },
     {
-      "title": "4 alternatives to the Nvidia Shield TV Pro worth using",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckd3dWVoRFdVNE1vUElLeTVDeEdraXQ2VVNfT3UtWF9CQXFKbmpxUHVKclJhX05RQWdLeXpHOERPSGVoMGt0LTRJUlRMZlAyTlllMTBmVHdRRS1oSW9NTVlhRmZoNTU4LXNkUmw0UXI1eXJfbThaYXd4cXBHYzgydWhtYmVRTEVB?oc=5",
-      "source": "Pocket-lint",
-      "date": "2026-12-24",
-      "timestamp": 1798131679.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "Realme 17 Ultra Malaysian Variant Receives GCF Certification Revealing Connectivity Specs Ahead of Launch",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUzh4Q252V2w3MjFhdHpRMWlqOWZIMlViNXBWR1Q4bkQ0Wnlmc0NLOE9qTFhhbjBrZmN5X0RVY2k1bFJiTG1PV1hHemN5aXNtbVZRQXdrWGpWWFFzdHR6WWdNbFJ3eWJBZG5aUlFVOW1OaUcyOEkyM1Jab281emVuVTc3cmZFd2J5WDdUX2tkblpfd0Z5WnVrTV90VnV5UnpuRUNQMVd4MXdGVkZzWS00SHd5VjVxckJ2RHFMeExHeU53WThLcTZVaThWVW1ZOEpKaVlfdDJoNFVlQ1l1T1l4cGdCR3hOUQ?oc=5",
-      "source": "The Tech Outlook",
-      "date": "2026-12-24",
-      "timestamp": 1798084007.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "Panasonic Secures Permanent Injunction Against HMD In Brazil, Court Reaffirms Legitimacy Of Pool-only Licensing Offer",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbUNmR2dMQ0c4dERzcnlFSWx0dmZZbFhuOGhlWDVSNkV3a2tFWmlhUXMxdkxRZHkxVE15cThIWU5HcF9kVUFEVUMyckFyMkQyR1pmUUluVjlMOXJjSFhER3l4RXRXVmtjSFl6Zm1odUFfT3d6T1hlVHltR2NxcGViSWFLZ010Z01MeWlqUUtQLTYxeEpkS19uZnJ5VkxQRDNUNGpiTGRGWVBYaVJ2U1ZmeDhxeTVwbE91Y3BIT2hWUVpJN2tOVVBGVklIUC10SU5lclF4TWpiRDlWV1R2UDBiZERXZWE0a0oxU09SVTkxeGV3WkJxSnA5MktFX2IyM2JfcFZRMUxaV1pqNFdhNndUWA?oc=5",
-      "source": "Legal 500",
+      "title": "Better video quality without eating through your data? AV2 could make it happen",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2dvTlNmYTF2RTlQZkt0VUl2TmxhLXhidUdYRUF5Vkpid0ljUE1fNHJJdVNaa3o0RTQ3T2hkeF9xQ295Tmh2c3V1TkhWeXN4Y01Ob0I2OVVTSUFUckhRQXF6aDB0cjFrcFpNS2tPOG9MS3Bia3ZKZGMtN0VHWHQ1Y254RGpjNFhBV29LMDJYNE1uOFlXTzM0?oc=5",
+      "source": "Yahoo Tech",
       "date": "2026-12-23",
-      "timestamp": 1798045576.0,
+      "timestamp": 1798058150.0,
       "tags": [
-        "Industry News"
+        "AV2"
       ]
     },
     {
@@ -83,51 +63,11 @@
       ]
     },
     {
-      "title": "InterDigital secures tenth injunction against Disney in Brazil",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTEtSQlk0b21INkRya0hQZ1RzWE5MUFBCcl9zSHYzbmd1RTZNaWQ2N0F4dVhWOG91MDlFdXhZckEtVlVVN21BU3pFbTlVcHEwRmtLY3ViemRfN0EzS0xNVjc1LU82dW13NzJnN2tiZ2dUSXZZSVJPSGNQMkZQeTFSWElKMHowSVRoT2s0?oc=5",
-      "source": "grafa.com",
-      "date": "2026-12-21",
-      "timestamp": 1797871320.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "InterDigital secures injunction on Disney over HDR10+, Dolby Vision assets",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTTNQUldVY1lSU2J0bk5fcV9XdzhzaURteFl6U1ptcVU2N0YwdFZUbWVUaXE5Wm1iQ0h6eGRfUWNaa2JQajRsMGd2bkQ4azRaMWFxWUVES1pCcDFyNDZmTjFzMFJwM1ZOT0kyenUwVksweXdBYnZ1RDNSQXYxWVJENEY3SWhVNllUTThiVVNHTDRtSWdHNnphLXRoLXV4dW9hbHo2LUVNTHQyNTNvcUNubmFTSUFDUQ?oc=5",
-      "source": "Telecompaper",
-      "date": "2026-12-21",
-      "timestamp": 1797859014.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "SVT-AV2: New Open-Source Video Encoder for the AV2 Standard Available for Public Testing for the First Time",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGFBSldxNUZZMEEzb3o5WTV5N2lwUDFzV0NsNXNpZjczUGZrSEpDLVdYNGpyeHo3eWZUQkRObUJJYWcyR203U2k1M2NEWHlQT2R3MU5vczAzTFZjZ0lWYWZWVDBrMjhkS3E4c2wtemViT2tNUnd6a3dGWVlEMW5XZVRn?oc=5",
-      "source": "igor´sLAB",
-      "date": "2026-12-21",
-      "timestamp": 1797829200.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
       "title": "SVT-AV2, an Open-Source Encoder for the AV2 Video Codec, Is Released on GitHub",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCZHVGbHdXQlhEOWdoUk11czZtcG9SSXBPd1dBa2Rlekw3M2xqdDBpSVUzTURSMzhMSDY2NFZEOFk4SWlpYmtoM2NGNXY4czd1OHRpZ3g5RE1zbzhuaXBIM2p3?oc=5",
       "source": "XenoSpectrum",
       "date": "2026-12-21",
       "timestamp": 1797815216.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "Better video quality without eating through your data? AV2 could make it happen",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1lPNVEyNnFpNFh1RmwteEpHcVZSZXVnWVk3MmUxSTh0MUc2OTJOY19zckVHaU40YVlFY0x2ZzlQV3pUZldXNFZ6eWt1ZzhaamJvTEZVbUl1cjJWbmZvTlhRWXJjRmZ1ZGk1Y3pEb29PaGtRd3JGcGxyTnBrS054bDhOSExkVkRFb3pSUk1pUlh6Y1hGRlZwUl9jVXR3elhLYkE?oc=5",
-      "source": "Digital Trends",
-      "date": "2026-12-20",
-      "timestamp": 1797798950.0,
       "tags": [
         "AV2"
       ]
@@ -148,6 +88,47 @@
       "source": "MLQ.ai",
       "date": "2026-12-20",
       "timestamp": 1797785326.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "SVT-AV2 v0.1-rc2 Goes Public: Early Encoder Tests and Missing Features",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFVmVE9Pdk10LTNLN1ZvWmxvaGZIbTRQQjVDdmNMME1md1JUalYzNjNuS0RiWHNmX2E1ZU9FVVMtRXM3WUlwWE85Q1V3QjhOWWtMRGdISjdib3pWc2FYYVpkVFpBNVQ3UE92SW55TURYaTJkRVdBRXJtRm5FdVFzbUFQVjJMOGNRdlpTME9wQWNsdGNERWdlR0tKSnFzLUNQWEtaVEhtcllRQTQ?oc=5",
+      "source": "Windows Forum",
+      "date": "2026-12-20",
+      "timestamp": 1797781954.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "Intel-backed open-source AV2 encoder is now available for testing — AOMedia claims AV2 is typically 30% more efficient than AV1",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVTRud0Rycnc0QXlXQkoxUXlCVFJ2d0trdUJCV19NWlFlWkZOdGdSQXFZU2tQUGI1cHpteG9CaG5mZXpKR2VPdkZsTE5XZzlOMXpPUTNCMmxtNmw0SkZUUkpnalBSak5JWlBwdHZha1lJc3lDendDVjUyNUNkaDZkcmRNUjJuNE9pby1tWThuMHBjMDJyM2k3d3hfVnRlakozeDQ3eUdQTHF1SGE5ak9RNnJaMnFjdHRORi1ON0tqRnRISkoyZEU3RE93TEswUXdzN3JacENBTWpHQ1NGczFKbHc5Z0dqZC1yTW1wZi11cE15NEt5ZjVNQjgxRDk0cENWUVdMcGhwb2s0X0hJa05ZZ3FzNVJkNUlI?oc=5",
+      "source": "Tom's Hardware",
+      "date": "2026-12-20",
+      "timestamp": 1797780518.0,
+      "tags": [
+        "AV1",
+        "AV2"
+      ]
+    },
+    {
+      "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oRWRnZFJYMVNLQktCQlRFbEV4UE1yaTlGRkI4Ui1SR0tpblk5V0VJdVM4amNFdEdvQ0pWUHQ1S3AzOXN2c3RHVHotREU1TE45SzgxN1dGN19BRlU?oc=5",
+      "source": "Phoronix",
+      "date": "2026-12-19",
+      "timestamp": 1797691140.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "AOMedia releases open-source SVT-AV2 video encoder",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY0pBN0xNbkFhZ0hyQTJ3QUdzUVJPUDVvemVzbUhBTmhTTnUxb202cUZKeWo0N3N1Mk9hSExfX0pSYVlkZ2ZENVlsMC1TM3liZ1JxWlRmLXFtTlNhS1VvTl9pemRDWDhvYU95bm8tdDd3UkVDWW9ZSG9HODFkSzRQWF9OWTE?oc=5",
+      "source": "VideoCardz.com",
+      "date": "2026-12-19",
+      "timestamp": 1797689202.0,
       "tags": [
         "AV2"
       ]
