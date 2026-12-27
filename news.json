@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-26 10:11 KST",
+  "updated_at": "2026-12-27 09:48 KST",
   "articles": [
+    {
+      "title": "The SVT-AV2 v0.1 video codec has been released in its first stable version",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jbXM3Z1FqZk42b0VFZVR0X1Y1R0xkNzh6SzBFMjFSWVFTWXZNY0Vrd2NGXzllVWxud3VWZTNPWHYzdVhFcHVic1kxMDR2a0dMcE9TZ1JkRlgzUW5GX0s4V1pyQUhiQzhfdVFleg?oc=5",
+      "source": "HiTech.Expert",
+      "date": "2026-12-25",
+      "timestamp": 1798220586.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "Відеокодек SVT-AV2 v0.1 вийшов у першій стабільній версії",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BbEZRbFNVSXlyOFNST01Nd2V3WUVMejEwTEQxdDhjTDJLcE5BdUlqUnQzaTlreTJSTHlvblJPWEc0QUJhSTdjdHZYXzNoWHkzVE4w?oc=5",
+      "source": "HiTech.Expert",
+      "date": "2026-12-25",
+      "timestamp": 1798211579.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hN2lBSGJmbThETU5TN0lIcEZveU9vRGRicjJwM0FEOUNCWXRUcFRleVdtWm0ycjQ3T0wxaGNtMEhZNGZVdklkMEpsSjBDMTdwZksw?oc=5",
+      "source": "Phoronix",
+      "date": "2026-12-25",
+      "timestamp": 1798182000.0,
+      "tags": [
+        "AV2"
+      ]
+    },
     {
       "title": "A development version of 'SVT-AV2,' an open-source encoder for the 'AV2' video codec, which boasts approximately 30% higher compression efficiency than AV1, has been released.",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ad1Itd3o5bkdGZEo3Wnh2el9DS1JwMDRUc0lXUVZpX0s2eW5KbTlnZGxIU0h4c2FOa0IxMzdlbXlGOHV0V2FSNHM2WktXTThKRUtxT05JblBOMW9uTFB3?oc=5",
@@ -18,16 +48,6 @@
       "source": "Yahoo Tech",
       "date": "2026-12-23",
       "timestamp": 1798058150.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "SVT-AV2 Encoder Goes Public, but Give It 16 Threads and It Uses Fewer Than Three",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0llQWUzV21YVkRURDFMc3pPMGdwY0k1N1BpSGtXUTJXanhzZnBZZVBpYjhyd2MtcXowUkdtcTFYRmtReDlaNmE1ZWpSZXBKOFkwNWtYMWo0ZV9oNlFSaDdkVzY0UzhrS1p2TmpPVV9hTlkwMjBjNWFLbEVPYVltSU5zZld6N3RGU0EwRjQydTU1aVJkNG5DSnh2RU5WZ0hRNkZFamxYQTJ0Zlk?oc=5",
-      "source": "Hardware Busters",
-      "date": "2026-12-23",
-      "timestamp": 1798009720.0,
       "tags": [
         "AV2"
       ]
@@ -54,30 +74,20 @@
     },
     {
       "title": "The first open-source AV2 video encoder is here",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFdaTFpzZzk3V0V0Q0RWVFVoSHg4UEZWU2RCaXI0ME8ybWd1Y3ZFN0VSNDhBbXlpcHlSLW1uZ0puNXVnZjVEellfX3F2VVB5LUZxNWM0dXp3dzJrb0xzWkJkdzB2N3Vob2tlU0tILW9iYW5yZTVwQS1URjh3ZE9faWZTRXM1blFPTHFWeEtR?oc=5",
-      "source": "Adafruit",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVYxY0lDd19SZGl3WUFUcHZyYWRNS1VOTnlQQWt3aV9aRFBLeDNmd0hHNUlRTGlNUWhHeGpQLUtFbld2RWFuUXNxWWs4Yy1TeFg4eWZoaV9USVRGWXVjYnVvMkhGRGhfa25HYk9USzZkNEF4Rmdrb3RiUkNlc1IwNHkxaW9HajlONVE?oc=5",
+      "source": "TechSpot",
       "date": "2026-12-21",
-      "timestamp": 1797887804.0,
+      "timestamp": 1797872836.0,
       "tags": [
         "AV2"
       ]
     },
     {
-      "title": "SVT-AV2, an Open-Source Encoder for the AV2 Video Codec, Is Released on GitHub",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCZHVGbHdXQlhEOWdoUk11czZtcG9SSXBPd1dBa2Rlekw3M2xqdDBpSVUzTURSMzhMSDY2NFZEOFk4SWlpYmtoM2NGNXY4czd1OHRpZ3g5RE1zbzhuaXBIM2p3?oc=5",
-      "source": "XenoSpectrum",
+      "title": "SVT-AV2: New Open-Source Video Encoder for the AV2 Standard Available for Public Testing for the First Time",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGFBSldxNUZZMEEzb3o5WTV5N2lwUDFzV0NsNXNpZjczUGZrSEpDLVdYNGpyeHo3eWZUQkRObUJJYWcyR203U2k1M2NEWHlQT2R3MU5vczAzTFZjZ0lWYWZWVDBrMjhkS3E4c2wtemViT2tNUnd6a3dGWVlEMW5XZVRn?oc=5",
+      "source": "igor´sLAB",
       "date": "2026-12-21",
-      "timestamp": 1797815216.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "AOMedia’s SVT-AV2 is out for testing. Don’t hand it your whole video library",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5iQzRta0dCaXhpMWg1YndmTlJPQTNFWHo2a1V2SEZJVURNb3YxMThhWFQtWTE4MnNlWURtRmVULWZHY0Vo?oc=5",
-      "source": "Digg",
-      "date": "2026-12-20",
-      "timestamp": 1797786265.0,
+      "timestamp": 1797829200.0,
       "tags": [
         "AV2"
       ]
@@ -88,16 +98,6 @@
       "source": "MLQ.ai",
       "date": "2026-12-20",
       "timestamp": 1797785326.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "SVT-AV2 v0.1-rc2 Goes Public: Early Encoder Tests and Missing Features",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFVmVE9Pdk10LTNLN1ZvWmxvaGZIbTRQQjVDdmNMME1md1JUalYzNjNuS0RiWHNmX2E1ZU9FVVMtRXM3WUlwWE85Q1V3QjhOWWtMRGdISjdib3pWc2FYYVpkVFpBNVQ3UE92SW55TURYaTJkRVdBRXJtRm5FdVFzbUFQVjJMOGNRdlpTME9wQWNsdGNERWdlR0tKSnFzLUNQWEtaVEhtcllRQTQ?oc=5",
-      "source": "Windows Forum",
-      "date": "2026-12-20",
-      "timestamp": 1797781954.0,
       "tags": [
         "AV2"
       ]
@@ -114,23 +114,13 @@
       ]
     },
     {
-      "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oRWRnZFJYMVNLQktCQlRFbEV4UE1yaTlGRkI4Ui1SR0tpblk5V0VJdVM4amNFdEdvQ0pWUHQ1S3AzOXN2c3RHVHotREU1TE45SzgxN1dGN19BRlU?oc=5",
-      "source": "Phoronix",
-      "date": "2026-12-19",
-      "timestamp": 1797691140.0,
+      "title": "InterDigital secures injunction on Disney over HDR10+, Dolby Vision assets",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTTNQUldVY1lSU2J0bk5fcV9XdzhzaURteFl6U1ptcVU2N0YwdFZUbWVUaXE5Wm1iQ0h6eGRfUWNaa2JQajRsMGd2bkQ4azRaMWFxWUVES1pCcDFyNDZmTjFzMFJwM1ZOT0kyenUwVksweXdBYnZ1RDNSQXYxWVJENEY3SWhVNllUTThiVVNHTDRtSWdHNnphLXRoLXV4dW9hbHo2LUVNTHQyNTNvcUNubmFTSUFDUQ?oc=5",
+      "source": "Telecompaper",
+      "date": "2026-12-20",
+      "timestamp": 1797753600.0,
       "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "AOMedia releases open-source SVT-AV2 video encoder",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY0pBN0xNbkFhZ0hyQTJ3QUdzUVJPUDVvemVzbUhBTmhTTnUxb202cUZKeWo0N3N1Mk9hSExfX0pSYVlkZ2ZENVlsMC1TM3liZ1JxWlRmLXFtTlNhS1VvTl9pemRDWDhvYU95bm8tdDd3UkVDWW9ZSG9HODFkSzRQWF9OWTE?oc=5",
-      "source": "VideoCardz.com",
-      "date": "2026-12-19",
-      "timestamp": 1797689202.0,
-      "tags": [
-        "AV2"
+        "Industry News"
       ]
     }
   ]
