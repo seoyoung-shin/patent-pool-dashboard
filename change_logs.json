@@ -29,10 +29,43 @@
       "removed_sub": [],
       "renamed_sub": [],
       "total": 432
+    },
+    {
+      "date": "2026-12-28",
+      "added_comp": [
+        "Automobili Lamborghini S.p.A.",
+        "Incode Technologies, Inc.",
+        "Nyu Automation Private Limited",
+        "Porsche AG",
+        "Tescom Japan Co., Ltd."
+      ],
+      "removed_comp": [],
+      "renamed_comp": [],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 437
     }
   ],
   "aa_vvc_licensors": [],
-  "aa_vvc_licensees": [],
+  "aa_vvc_licensees": [
+    {
+      "date": "2026-12-28",
+      "added_comp": [
+        "DENSO Corporation",
+        "Eagle Kingdom Technologies Limited",
+        "Lumens Digital Optics Inc.",
+        "NEC Corporation",
+        "VITEC S.A."
+      ],
+      "removed_comp": [],
+      "renamed_comp": [],
+      "added_sub": [],
+      "removed_sub": [],
+      "renamed_sub": [],
+      "total": 58
+    }
+  ],
   "aa_vcl_licensors": [],
   "aa_vcl_licensees": [],
   "avanci_video_licensors": []
