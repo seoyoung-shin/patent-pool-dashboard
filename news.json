@@ -1,14 +1,54 @@
 {
-  "updated_at": "2026-12-28 10:05 KST",
+  "updated_at": "2026-12-29 12:42 KST",
   "articles": [
     {
-      "title": "Відеокодек SVT-AV2 v0.1 вийшов у першій стабільній версії",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BbEZRbFNVSXlyOFNST01Nd2V3WUVMejEwTEQxdDhjTDJLcE5BdUlqUnQzaTlreTJSTHlvblJPWEc0QUJhSTdjdHZYXzNoWHkzVE4w?oc=5",
-      "source": "HiTech.Expert",
-      "date": "2026-12-25",
-      "timestamp": 1798211579.0,
+      "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xemM3T2F6Q0szMml3eXk5bWhydURZSHNEWFF3OTFTb0JuMF93VWk0T1pEUW01SjJXcnhtZXdBa3RnOFhwSDVfUFA1X2lqaFBfSGc?oc=5",
+      "source": "Phoronix",
+      "date": "2026-12-28",
+      "timestamp": 1798456920.0,
       "tags": [
         "AV2"
+      ]
+    },
+    {
+      "title": "LibreCodec 0.13.0 Brings HEVC and HEIC Support to Windows 10 and 11; Edge HEVC Unsupported",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWpHNnEtWkZ6WFFCaGRwakIwUmlPMVlrUUlQUjY4RVpDZUJMVDQ2TE9lazA5QjcxR2EwZVl2b0g1R3RTck14RDBlM1I2UERCWVhQU3lGLXpJLTlJSWltTGdOOEFobWdISFRkMC1SZXpjaGc0VU83Qm5jd2ZZUmpyelBqR1didHRnNHZ6NXNNUGYwTUp5Q2tKajBEY0k0YXNGMVh4RlVGNFBUcUxCdC1TNnNtQXhKT3ZxUlBTUUl1ZnEtSDdiTUE?oc=5",
+      "source": "Windows Forum",
+      "date": "2026-12-27",
+      "timestamp": 1798413699.0,
+      "tags": [
+        "HEVC"
+      ]
+    },
+    {
+      "title": "VideoLAN's dav1d 1.6.0 speeds 64-thread AV1 decoding by 40%",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTkFrdU1LeTFqREdwVkRack1mbHZ5QmNoSHB2a1NzcE5OZVJ6R3RoZGxTbzdjQlBwSjNXN3VlYzFla3pWaWZ4SnpfZ2RoNEtVcDV4RjhPV2dldll5cjZFeHh5UXpjQ1NFOXhhYUJ5UGU2QWZHbDBmdmJhYi1rM3BLVmZB?oc=5",
+      "source": "MLQ.ai",
+      "date": "2026-12-27",
+      "timestamp": 1798387501.0,
+      "tags": [
+        "AV1"
+      ]
+    },
+    {
+      "title": "New Intel technologies: up to 39% memory savings and promising transistors",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzhla1F3UWVHbFhjZzZ1UDNMVzc0djZsMkdMOFpvcnoxMDR6STdINFdxR0NWWjV4bVRmcGlzX09NaUlSTC1Ecmh6aEFRM3g2cS1ycXpTcTR0SFBMZ0c2N285MTd1cFNuYVEycmFDU3hUWlMybU5aNzF1UFdPX1VWMHRR?oc=5",
+      "source": "HiTech.Expert",
+      "date": "2026-12-25",
+      "timestamp": 1798222401.0,
+      "tags": [
+        "Industry News"
+      ]
+    },
+    {
+      "title": "Is Nvidia Finally Making A Shield TV Successor? Here's What We Know So Far",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96TzExdzlHbkM2QzJiNkpvQ0ZtV1pZVER3NmFmNDlTNkl6YURKWk5GamVNOFFJWG9yczVtcmR0SkRPcnRZQl8wWUNsM3VueWE1U1ktT2hLZTdoazRLeEwzTUUxLUN3Tk43UkxpUA?oc=5",
+      "source": "BGR",
+      "date": "2026-12-25",
+      "timestamp": 1798210020.0,
+      "tags": [
+        "Industry News"
       ]
     },
     {
@@ -67,26 +107,6 @@
       "source": "gHacks",
       "date": "2026-12-22",
       "timestamp": 1797945060.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "The first open-source AV2 video encoder is here",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVYxY0lDd19SZGl3WUFUcHZyYWRNS1VOTnlQQWt3aV9aRFBLeDNmd0hHNUlRTGlNUWhHeGpQLUtFbld2RWFuUXNxWWs4Yy1TeFg4eWZoaV9USVRGWXVjYnVvMkhGRGhfa25HYk9USzZkNEF4Rmdrb3RiUkNlc1IwNHkxaW9HajlONVE?oc=5",
-      "source": "TechSpot",
-      "date": "2026-12-21",
-      "timestamp": 1797872836.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "SVT-AV2: New Open-Source Video Encoder for the AV2 Standard Available for Public Testing for the First Time",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOGFBSldxNUZZMEEzb3o5WTV5N2lwUDFzV0NsNXNpZjczUGZrSEpDLVdYNGpyeHo3eWZUQkRObUJJYWcyR203U2k1M2NEWHlQT2R3MU5vczAzTFZjZ0lWYWZWVDBrMjhkS3E4c2wtemViT2tNUnd6a3dGWVlEMW5XZVRn?oc=5",
-      "source": "igor´sLAB",
-      "date": "2026-12-21",
-      "timestamp": 1797829200.0,
       "tags": [
         "AV2"
       ]
