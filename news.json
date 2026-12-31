@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-30 10:52 KST",
+  "updated_at": "2026-12-31 10:43 KST",
   "articles": [
+    {
+      "title": "AV2 Vulkan Decoder",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tM19TdkNiZTZpVlEwQTlxbm5KY2NDVWwtT1NuN3ZvOFRHX3pSQ2VJemtHNTctc2M4ZkdQRDhHSkJTVnExcjBMR3Y4b0dXdWtFTVNTWmV2YTVVaTllcUtwWlBn?oc=5",
+      "source": "App Developer Magazine",
+      "date": "2026-12-30",
+      "timestamp": 1798660849.0,
+      "tags": [
+        "AV2"
+      ]
+    },
+    {
+      "title": "KLM's Amsterdam-to-Minneapolis review finds cabin trade-offs",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmtKaEw3VU9xZ2ZvUUt2QkZUaXc2OElfNERycEk1b1RmVVpYZWdmRVUxN2dvREJqUk51blFZaUVnT3BPUy1lalVKOXNtYXU5cUlYQVBYcTRQSkN2d0xlVzhwNWpodFdmaHlBSWRpWW43Z1QwWlJ5Ul9aT21kcUFpUWtKVHNGLTItWHNwOEkxMy1HZTFhVDMtTXZR?oc=5",
+      "source": "www.insideflyer.com",
+      "date": "2026-12-30",
+      "timestamp": 1798656131.0,
+      "tags": [
+        "Industry News"
+      ]
+    },
+    {
+      "title": "AV2 decoding: Vulkan reaches 189 FPS in 4K",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3NvTlE1TjQ2ejdDckNpLUpXRUJGRXNXTE12LUhzdENaNVA4MGhvalR2LUg0NWpPMWVfV3RrczdwWnZtNG5TUklUVWVSYUtuRHlqMHdpdS01RDAxNFV6MzE1VzhOamdBUlFIQ1Y2bGo4dDc1cEZacThidFRrTlh2LTRoMDByemN5alpxSFRWRExuVXZsM3JubmhRXzJiaHp4LU5BS08xYmJfbGdYRzdyRUU3Y0djUXZUbkE0QlZR?oc=5",
+      "source": "KarloBag.eu",
+      "date": "2026-12-30",
+      "timestamp": 1798596681.0,
+      "tags": [
+        "AV2"
+      ]
+    },
     {
       "title": "AV2 Video Decoding Accelerated on GPU: av2-vulkan Hits Up to 2.1x the Speed of CPU-Based dav2d on Radeon RX 7900 XT",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZU1KQkpGVVhrS04wamVaeXZJWkVDVEV2SEcyRC1PM1llUEFNUWYzMm9Jb0FtSjFFZE1IQzlIUkNtUXJQaldRaUZ0dEN5OHB4OTR5VGpXX1NtVkd0Zl9SRk94OHNOV2V1Y2ZJOGFHNkU?oc=5",
@@ -22,16 +52,6 @@
       ]
     },
     {
-      "title": "LibreCodec 0.13.0 Brings HEVC and HEIC Support to Windows 10 and 11; Edge HEVC Unsupported",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWpHNnEtWkZ6WFFCaGRwakIwUmlPMVlrUUlQUjY4RVpDZUJMVDQ2TE9lazA5QjcxR2EwZVl2b0g1R3RTck14RDBlM1I2UERCWVhQU3lGLXpJLTlJSWltTGdOOEFobWdISFRkMC1SZXpjaGc0VU83Qm5jd2ZZUmpyelBqR1didHRnNHZ6NXNNUGYwTUp5Q2tKajBEY0k0YXNGMVh4RlVGNFBUcUxCdC1TNnNtQXhKT3ZxUlBTUUl1ZnEtSDdiTUE?oc=5",
-      "source": "Windows Forum",
-      "date": "2026-12-27",
-      "timestamp": 1798413699.0,
-      "tags": [
-        "HEVC"
-      ]
-    },
-    {
       "title": "VideoLAN's dav1d 1.6.0 speeds 64-thread AV1 decoding by 40%",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTkFrdU1LeTFqREdwVkRack1mbHZ5QmNoSHB2a1NzcE5OZVJ6R3RoZGxTbzdjQlBwSjNXN3VlYzFla3pWaWZ4SnpfZ2RoNEtVcDV4RjhPV2dldll5cjZFeHh5UXpjQ1NFOXhhYUJ5UGU2QWZHbDBmdmJhYi1rM3BLVmZB?oc=5",
       "source": "MLQ.ai",
@@ -42,6 +62,16 @@
       ]
     },
     {
+      "title": "Freenet 1.0 Launches as a Server-Free Web for Apps, but It Does Not Promise Anonymity",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXAySmZqMUtTWXlCaEhPM3g0M3pETXhSZjVtMF83bjVjaHBCMDdubUt4UnEtYXFkVmFNYlU3YllpRUdLR2tGaFcxSXVpb0RkWXBIeWxYX3pjZzRaWmNCNkNUSm1kS25vLXowRjhIMnVxYTRvcEFwbktvbkNGbi1VRTk3YkFQdw?oc=5",
+      "source": "gHacks",
+      "date": "2026-12-27",
+      "timestamp": 1798385472.0,
+      "tags": [
+        "Industry News"
+      ]
+    },
+    {
       "title": "New Intel technologies: up to 39% memory savings and promising transistors",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzhla1F3UWVHbFhjZzZ1UDNMVzc0djZsMkdMOFpvcnoxMDR6STdINFdxR0NWWjV4bVRmcGlzX09NaUlSTC1Ecmh6aEFRM3g2cS1ycXpTcTR0SFBMZ0c2N285MTd1cFNuYVEycmFDU3hUWlMybU5aNzF1UFdPX1VWMHRR?oc=5",
       "source": "HiTech.Expert",
@@ -49,16 +79,6 @@
       "timestamp": 1798222401.0,
       "tags": [
         "Industry News"
-      ]
-    },
-    {
-      "title": "The SVT-AV2 v0.1 video codec has been released in its first stable version",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jbXM3Z1FqZk42b0VFZVR0X1Y1R0xkNzh6SzBFMjFSWVFTWXZNY0Vrd2NGXzllVWxud3VWZTNPWHYzdVhFcHVic1kxMDR2a0dMcE9TZ1JkRlgzUW5GX0s4V1pyQUhiQzhfdVFleg?oc=5",
-      "source": "HiTech.Expert",
-      "date": "2026-12-25",
-      "timestamp": 1798220586.0,
-      "tags": [
-        "AV2"
       ]
     },
     {
@@ -87,46 +107,6 @@
       "source": "Pocket-lint",
       "date": "2026-12-24",
       "timestamp": 1798131679.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "Realme 17 Ultra Malaysian Variant Receives GCF Certification Revealing Connectivity Specs Ahead of Launch",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUzh4Q252V2w3MjFhdHpRMWlqOWZIMlViNXBWR1Q4bkQ0Wnlmc0NLOE9qTFhhbjBrZmN5X0RVY2k1bFJiTG1PV1hHemN5aXNtbVZRQXdrWGpWWFFzdHR6WWdNbFJ3eWJBZG5aUlFVOW1OaUcyOEkyM1Jab281emVuVTc3cmZFd2J5WDdUX2tkblpfd0Z5WnVrTV90VnV5UnpuRUNQMVd4MXdGVkZzWS00SHd5VjVxckJ2RHFMeExHeU53WThLcTZVaThWVW1ZOEpKaVlfdDJoNFVlQ1l1T1l4cGdCR3hOUQ?oc=5",
-      "source": "The Tech Outlook",
-      "date": "2026-12-24",
-      "timestamp": 1798084007.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "Better video quality without eating through your data? AV2 could make it happen",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2dvTlNmYTF2RTlQZkt0VUl2TmxhLXhidUdYRUF5Vkpid0ljUE1fNHJJdVNaa3o0RTQ3T2hkeF9xQ295Tmh2c3V1TkhWeXN4Y01Ob0I2OVVTSUFUckhRQXF6aDB0cjFrcFpNS2tPOG9MS3Bia3ZKZGMtN0VHWHQ1Y254RGpjNFhBV29LMDJYNE1uOFlXTzM0?oc=5",
-      "source": "Yahoo Tech",
-      "date": "2026-12-23",
-      "timestamp": 1798058150.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
-      "title": "Panasonic Secures Permanent Injunction Against HMD In Brazil, Court Reaffirms Legitimacy Of Pool-only Licensing Offer",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbUNmR2dMQ0c4dERzcnlFSWx0dmZZbFhuOGhlWDVSNkV3a2tFWmlhUXMxdkxRZHkxVE15cThIWU5HcF9kVUFEVUMyckFyMkQyR1pmUUluVjlMOXJjSFhER3l4RXRXVmtjSFl6Zm1odUFfT3d6T1hlVHltR2NxcGViSWFLZ010Z01MeWlqUUtQLTYxeEpkS19uZnJ5VkxQRDNUNGpiTGRGWVBYaVJ2U1ZmeDhxeTVwbE91Y3BIT2hWUVpJN2tOVVBGVklIUC10SU5lclF4TWpiRDlWV1R2UDBiZERXZWE0a0oxU09SVTkxeGV3WkJxSnA5MktFX2IyM2JfcFZRMUxaV1pqNFdhNndUWA?oc=5",
-      "source": "Legal 500",
-      "date": "2026-12-23",
-      "timestamp": 1798045576.0,
-      "tags": [
-        "Industry News"
-      ]
-    },
-    {
-      "title": "Photoshop 28.1 and Lightroom Let Users Turn Off Generative AI Features With One Setting",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYVBFWWljVXJsX2lHQklsR0NQcUdvTUNHZzZkUkE2NFpSUmVtMXVGcTZ6cUMxYzljVVNHdFFXOEI2Z2tLT2p5ZHVXb0lKSTVZQmFCb1ZqbUVxV1dsSkdYeGVUWnRFazBXTk5xSDV1dmZLbVFxcXlrZWYySksyeTd5NzIydw?oc=5",
-      "source": "gHacks",
-      "date": "2026-12-23",
-      "timestamp": 1798017614.0,
       "tags": [
         "Industry News"
       ]
