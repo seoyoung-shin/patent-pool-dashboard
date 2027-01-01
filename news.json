@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:43 KST",
+  "updated_at": "2027-01-01 10:54 KST",
   "articles": [
     {
       "title": "AV2 Vulkan Decoder",
@@ -32,16 +32,6 @@
       ]
     },
     {
-      "title": "AV2 Video Decoding Accelerated on GPU: av2-vulkan Hits Up to 2.1x the Speed of CPU-Based dav2d on Radeon RX 7900 XT",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZU1KQkpGVVhrS04wamVaeXZJWkVDVEV2SEcyRC1PM1llUEFNUWYzMm9Jb0FtSjFFZE1IQzlIUkNtUXJQaldRaUZ0dEN5OHB4OTR5VGpXX1NtVkd0Zl9SRk94OHNOV2V1Y2ZJOGFHNkU?oc=5",
-      "source": "XenoSpectrum",
-      "date": "2026-12-29",
-      "timestamp": 1798507345.0,
-      "tags": [
-        "AV2"
-      ]
-    },
-    {
       "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xemM3T2F6Q0szMml3eXk5bWhydURZSHNEWFF3OTFTb0JuMF93VWk0T1pEUW01SjJXcnhtZXdBa3RnOFhwSDVfUFA1X2lqaFBfSGc?oc=5",
       "source": "Phoronix",
@@ -52,13 +42,13 @@
       ]
     },
     {
-      "title": "VideoLAN's dav1d 1.6.0 speeds 64-thread AV1 decoding by 40%",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTkFrdU1LeTFqREdwVkRack1mbHZ5QmNoSHB2a1NzcE5OZVJ6R3RoZGxTbzdjQlBwSjNXN3VlYzFla3pWaWZ4SnpfZ2RoNEtVcDV4RjhPV2dldll5cjZFeHh5UXpjQ1NFOXhhYUJ5UGU2QWZHbDBmdmJhYi1rM3BLVmZB?oc=5",
-      "source": "MLQ.ai",
+      "title": "LibreCodec 0.13.0 Brings HEVC and HEIC Support to Windows 10 and 11; Edge HEVC Unsupported",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWpHNnEtWkZ6WFFCaGRwakIwUmlPMVlrUUlQUjY4RVpDZUJMVDQ2TE9lazA5QjcxR2EwZVl2b0g1R3RTck14RDBlM1I2UERCWVhQU3lGLXpJLTlJSWltTGdOOEFobWdISFRkMC1SZXpjaGc0VU83Qm5jd2ZZUmpyelBqR1didHRnNHZ6NXNNUGYwTUp5Q2tKajBEY0k0YXNGMVh4RlVGNFBUcUxCdC1TNnNtQXhKT3ZxUlBTUUl1ZnEtSDdiTUE?oc=5",
+      "source": "Windows Forum",
       "date": "2026-12-27",
-      "timestamp": 1798387501.0,
+      "timestamp": 1798413699.0,
       "tags": [
-        "AV1"
+        "HEVC"
       ]
     },
     {
@@ -99,16 +89,6 @@
       "timestamp": 1798182000.0,
       "tags": [
         "AV2"
-      ]
-    },
-    {
-      "title": "4 alternatives to the Nvidia Shield TV Pro worth using",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckd3dWVoRFdVNE1vUElLeTVDeEdraXQ2VVNfT3UtWF9CQXFKbmpxUHVKclJhX05RQWdLeXpHOERPSGVoMGt0LTRJUlRMZlAyTlllMTBmVHdRRS1oSW9NTVlhRmZoNTU4LXNkUmw0UXI1eXJfbThaYXd4cXBHYzgydWhtYmVRTEVB?oc=5",
-      "source": "Pocket-lint",
-      "date": "2026-12-24",
-      "timestamp": 1798131679.0,
-      "tags": [
-        "Industry News"
       ]
     }
   ]
